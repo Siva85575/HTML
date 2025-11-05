@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Math Object Properties and Methods</title>
+</head>
+<body>
+	<h2>Math Object Example</h2>
+	<p id = "output"></p>
+	<script>
+		//Math object properties
+		let pivalue = Math.PI;//value of PI
+		let evalue = Math.E;//value of Euler's number
+		let sqrtvalue = Math.SQRT2;//square root of 2
+		//Math object methods
+		let absvalue = Math.abs(-25);//absolute value
+		let sqrtResult = Math.sqrt(16);//square root
+		let powResult = Math.pow(2, 5);//power of a number
+		let minValue = Math.min(3,9,2,15,7);//minimum value
+		let maxValue = Math.max(3,9,2,15,7);//maximum value
+		let randomValue = Math.random();//random number between 0 and 1
+		let roundValue = Math.round(4.7);//round to nearest integer
+		let floorValue = Math.floor(4.8);//round down to nearest integer
+		let ceilValue = Math.ceil(4.2);//round up to nearest integer
+		document.getElementById("output").innerHTML = 
+		    "<b>Properties:</b><br>" +
+		    "Value of PI: " + pivalue + "<br>" +
+			"value of Euler's number: " + evalue + "<br>" +
+			"Square root of 2: " + sqrtvalue + "<br><br>" +
+			"<b>Methods:</b><br>" +
+			"Absolute value of -25: " + absvalue + "<br>" +
+			"Square root of 16: " + sqrtResult + "<br>" +
+			"2 to the power of 5: " + powResult + "<br>" +
+			"Minimum value among (3,9,2,15,7): " + minValue + "<br>" +
+			"Maximum value among (3,9,2,15,7): " + maxValue + "<br>" +
+			"Random number between 0 and 1: " + randomValue + "<br>" +
+			"4.7 rounded to nearest integer: " + roundValue + "<br>" +
+			"4.8 rounded down to nearest integer: " + floorValue + "<br>" +
+			"4.2 rounded up to nearest integer: " + ceilValue;
+		</script>
+</body>
+</html>

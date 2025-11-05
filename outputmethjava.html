@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+</head>
+<body>
+	<h1>Javascript Output Methods</h1>
+
+	<button onclick="showAlert()">Show Alert</button>
+	<button onclick="logToConsole()">Log to Console</button>
+	<button onclick="writeToDOcument()">Write to Document</button>
+	<button onclick="updateDOM()">Update DOM</button>
+
+	<div id="outputArea">Output will appear here...</div>
+	<script>
+		//1.Alert box 
+		function showAlert(){
+			alert("This is an alert box!");
+		}
+
+		//2.Console log
+		function logToConsole(){
+			console.log("This is a message in the console.");
+		}
+
+		//3.Write to document
+		function writeToDocument(){
+			document.write("This is written to the document.");
+		}
+
+		//4.Update DOM
+		function updateDOM(){
+			document.getElementById("outputArea").innerText = "DOM updated!";   //or innerHTML
+		}
+	</script>
+</body>
+</html>

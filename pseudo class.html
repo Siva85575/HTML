@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pseudo-Class Selectors Examples</title>
+<style>
+a:hover{
+color:red;
+text-decoration:underline;
+}
+
+ul li:first-child{
+font-weight:bold;
+color:green;
+
+}
+
+ul li:last-child{
+font-style:italic;
+color:blue;
+}
+
+ul li:nth-child(2){
+background-color:#ffffcc;
+}
+
+input:focus{
+border:2px solid orange;
+outline:none;
+}
+
+input[type="checkbox"]:checked + label{
+color:darkblue;
+font-weight:bold;
+}
+
+a:visited{
+color:purple;
+}
+
+</style>
+</head>
+
+<body>
+<h1>Pseude-Class Seelctors Demo</h1>
+<a href="https://www.google.com/search?q=youtbe&rlz=1C1CHZN_enIN1122IN1123&oq=youtbe&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRhAMgYIAhBFGDsyDwgDEC4YChiDARixAxiABDIPCAQQABgKGIMBGLEDGIAEMg8IBRAAGAoYgwEYsQMYgAQyDAgGEAAYChixAxiABDIGCAcQBRhA0gEIMjE1NmowajeoAgCwAgA&sourceid=chrome&ie=UTF-8" taget="_blank">Hover or Visit Me</a>
+
+<ul>
+<li>First item</li>
+<li>Second item</li>
+<li>Third item</li>
+<li>Last item</li>
+</ul>
+
+<form>
+<p>
+<label for="name">Name:</label>
+<input type="text" id="name" placeholder="Type your name">
+</p>
+
+<p>
+<input type="checkbox" id="agree">
+<label for="agree"> I agree to the terms</label>
+</p>
+</form>
+</body>
+</html>

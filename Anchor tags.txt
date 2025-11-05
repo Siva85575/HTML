@@ -1,0 +1,8 @@
+<html>
+<body>
+<a href="C:\Users\Siva kumar\OneDrive\Desktop\HTML\WhatsApp Image 2025-05-09 at 21.01.21_0cc87aa1.jpg">Home</a><br>
+<a href="C:\Users\Public\Desktop\Google Chrome.lnk">about</a><br>
+<a href="">course offered</a><br>
+<a href="">placements</a>
+</body>
+</html

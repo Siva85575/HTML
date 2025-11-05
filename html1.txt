@@ -1,0 +1,42 @@
+<html>
+<head>
+
+<title>new tab</title>
+
+</head>
+
+<body bgcolor = "orange">
+<img src="C:\Users\Siva kumar\OneDrive\Desktop\satwick.jpg" align = "right" alt = "not visible"   height = "500" width = "500">
+
+<h1>hello</h1>
+<h2>hello</h2>
+<h3>hello</h3>
+<h4>hello</h4>
+<h5>hello</h5>
+<h6>hello</h6>
+
+<h1>first paragraph</h1>
+
+<p> hi this is <b>venkata siva kumar</b> </p>
+<h2>second paragraph</h2>
+<p>hello world ONE</p> 
+<h3>third paragraph</h3>
+
+<p><i>hello world two</i></p>
+<h4>fourth paragraph</h4>
+ 
+<p>hello world three</p>
+<h5>fifth paragraph</h5>
+ 
+<p>hello world four</p>
+<h6>sixth paragraph</h6>
+ 
+<marquee><p>BREAKING NEWS</p></marquee>   
+ <marquee direction = "left"><p> Satwik is getting married as he got 1000000000000000000000lpa package</p></marquee>
+
+<marquee direction = "right"><p>heelo</p></marquee>
+
+
+</body>
+
+</html>

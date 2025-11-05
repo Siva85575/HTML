@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>fibonacci series using functions</title>
+</head>
+<body>
+	<h2>Fibonacci series upto given numbers</h2>
+	<script>
+		//function to display fibonacci series upto n
+		function fibonacci(n) {
+			let a = 0, b = 1, next;
+			document.write("Fibonacci series upto " + n + ":<br>");
+			document.write(a + " "+ b + " ");
+
+			next = a+b;
+			while(next <= n) {
+				document.write(next + " ");
+				a = b;
+				b = next;
+				next = a + b;
+			}
+		}
+	</script>
+	
+</body>
+</html>

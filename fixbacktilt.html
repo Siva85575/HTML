@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Fixed titlted background(horizontal rotate)</title>
+	<style>
+		/*container content so you can scroll the page*/
+		body {
+			min-height:300vh;/*make scrollable to test the fixed background*/
+			margin: 0;
+			font-family: system-ui,Arial, sans-serif;
+		}
+
+		/*fixed background image*/
+		.tilted-bg{
+			position:fixed;
+			left:50%; /*center horizontally*/
+			top:50vh;/*halfway down the viewport*/
+			transform:translate(-50%,-50%) rotateZ(12deg) translateZ(0);
+			/*translate to center,then rotate; translateZ(0) trigger GPU acceleration*/
+			width: 60vw; /*size the image element*/
+			height: 40vh; /*size the image element*/
+			background-image: url(''); /*example image*/
+			background-size: cover; /*cover the entire element*/
+			background-position: center; /*center the image*/
+			background-repeat: no-repeat; /*prevent repeating*/
+			opacity: 0.8; /*slightly transparent*/
+			z-index: 9999; /*send to back*/
+			pointer-events:none; /*ignore mouse events*/
+			border-radius:12px;
+			box-shadow: 0 10px 30px rgba(0,0,0,0.25); /*subtle shadow for depth*/
+		}
+	</style>
+</head>
+<body>
+	<div class="tilted-bg"></div>
+	<h1 style="text-align:center; margin-top:150vh;">Scroll to see the fixed tilted background</h1>
+		<p style="text-align:center;">This is a demonstration of a fixed background image with a tilt effect.</p>
+		<p style="text-align:center;">You can replace the background image URL in the CSS to see different effects.</p>
+		<p style="text-align:center;">Feel free to experiment with the tilt angle and other CSS properties!</p>
+		<p style="text-align:center;">This is a demonstration of a fixed background image with a tilt effect.</p>
+		
+</body>
+</html>
+

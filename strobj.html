@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>String Object Example</title>
+</head>
+<body>
+	<h2>Javascript string Object Example</h2>
+	<p id = "output"></p>
+	<script>
+		//Create a string
+		let text = "Hello JavaScript World!";
+
+		//Using String Properties
+		let length = text.length; //property
+		
+		//Using String <Ethods
+		let upper = text.toUpperCase(); //convert to uppercase
+		let lower = text.toLowerCase(); //convert to lowercase
+		let sliced = text.slice(6,16); //extract a part of the string
+		let replaced = text.replace("World", "Programmers"); //replace a part of the string
+		let trimmed = text.trim(); //remove whitespace from both ends of the string
+		let charAtPos = text.charAt(7); //get character at a specific position
+		let index = text.indexOf("JavaScript"); //find the position of word
+		let splitted = text.trim().split(" "); //split the string into an array of substrings
+
+		//Display the results
+		document.getElementById("output").innerHTML =
+			"<b>Original String: </b> " + text + "<br>" +
+			"<b>Length: </b> " + length + "<br>" +
+			"<b>Uppercase: </b> " + upper + "<br>" +
+			"<b>Lowercase: </b> " + lower + "<br>" +
+			"<b>Sliced (6,16): </b>" + sliced + "<br>" +
+			"<b>Replaced 'World' with 'Programmers': </b> " + replaced + "<br>" +
+			"<b>Trimmed: </b>" + trimmed + "'<br>" +
+			"<b>Character at position 7: </b> " + charAtPos + "<br>" +
+			"<b>Index of 'JavaScript': </b>" + index + "<br>" +
+			"<b>Splitted by space: </b>" + splitted.join(", ");
+	</script>
+</body>
+</html>
